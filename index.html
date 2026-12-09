@@ -176,7 +176,7 @@ button,a{-webkit-tap-highlight-color:transparent}
 
 <ol class="stepper" id="stepper" aria-label="مسار الدراسة">
   <li><a href="#home" data-v="home"><i>⌂</i>الرئيسية</a></li>
-  <li><a href="#lesson-1" data-v="lesson-1"><i>1</i>شرح ٢-٤</a></li>
+  <li><a href="#lesson-1" data-v="lesson-1"><i>1</i>شرح ٣-١</a></li>
   <li><a href="#quiz-1" data-v="quiz-1"><i>؟</i>اختبار ١</a></li>
   <li><a href="#lesson-2" data-v="lesson-2"><i>2</i>شرح ٣-٢</a></li>
   <li><a href="#quiz-2" data-v="quiz-2"><i>؟</i>اختبار ٢</a></li>
@@ -186,15 +186,15 @@ button,a{-webkit-tap-highlight-color:transparent}
 <main class="view" id="v-home">
   <div class="hero card" style="border:0;background:var(--ink);color:var(--surface)">
     <h1>ملخص رياضيات ٢</h1>
-    <p>الصف الثاني الثانوي · الفصل الدراسي الأول. درسان من الفصلين الثاني والثالث، لكل درس لوحة شرح ثم اختبار قصير.</p>
+    <p>الصف الثاني الثانوي · الفصل الدراسي الأول. درسان من الفصل الثالث، لكل درس لوحة شرح ثم اختبار قصير.</p>
     <div class="by">عمل الطالب: محمد الصبغ</div>
     <div class="flow"><span>١ اقرأ اللوحة</span><span>٢ جرّب الأداة التفاعلية</span><span>٣ حل الاختبار</span></div>
   </div>
   <div class="picks">
     <a class="pick" href="#lesson-1">
-      <small>الفصل ٢ · المصفوفات</small>
-      <h2>الدرس ٢-٤ المحددات وقاعدة كرامر</h2>
-      <p>محدد ٢×٢ و٣×٣، حل الأنظمة الخطية بكرامر، ومساحة المثلث.</p>
+      <small>الفصل ٣ · كثيرات الحدود ودوالها</small>
+      <h2>الدرس ٣-١ الأعداد المركبة</h2>
+      <p>الوحدة التخيلية i، وقوى i، والجمع والضرب والمرافق والقسمة.</p>
       <span class="go">ابدأ الشرح ←</span>
     </a>
     <a class="pick l2" href="#lesson-2">
@@ -210,85 +210,77 @@ button,a{-webkit-tap-highlight-color:transparent}
 <section class="view" id="v-lesson-1">
   <article class="poster l1" aria-labelledby="h1">
     <header class="head">
-      <span class="tag">الفصل ٢ · المصفوفات · الدرس ٢-٤</span>
-      <h2 id="h1">المحددات وقاعدة كرامر</h2>
-      <p>نحسب عددًا واحدًا من المصفوفة المربعة، ثم نستخدمه لحل نظام معادلات خطية دون حذف أو تعويض.</p>
+      <span class="tag">الفصل ٣ · كثيرات الحدود ودوالها · الدرس ٣-١</span>
+      <h2 id="h1">الأعداد المركبة</h2>
+      <p>عدد جديد اسمه i يجعل لكل معادلة تربيعية جذورًا، حتى التي لا جذر حقيقي لها.</p>
       <div class="by">عمل الطالب: محمد الصبغ</div>
     </header>
     <div class="body">
       <div class="card">
-        <h3><span class="n">1</span>ما المحدد؟</h3>
-        <p>المحدد عدد حقيقي مرتبط بكل مصفوفة <b>مربعة</b>. يُرمز له بـ <span class="m">det(A)</span> أو <span class="m">|A|</span>.</p>
-        <p>المصفوفة غير المربعة ليس لها محدد.</p>
-        <div class="row"><span class="mat c2"><span>a</span><span>b</span><span>c</span><span>d</span></span></div>
+        <h3><span class="n">1</span>الوحدة التخيلية i</h3>
+        <div class="formula"><span class="m">i = √−1 &nbsp; , &nbsp; i² = −1</span></div>
+        <p>الجذر التربيعي لعدد سالب: <span class="m">√−a = i√a</span></p>
+        <p>مثال: <span class="m">√−9 = 3i</span> &nbsp; و &nbsp; <span class="m">√−5 = i√5</span></p>
       </div>
       <div class="card">
-        <h3><span class="n">2</span>محدد مصفوفة ٢×٢</h3>
-        <div class="row"><span class="mat c2"><span class="p">a</span><span class="q">b</span><span class="q">c</span><span class="p">d</span></span></div>
-        <div class="formula"><span class="m"><span class="pos">ad</span> − <span class="neg">bc</span></span></div>
-        <p><span class="pos">حاصل ضرب القطر الرئيسي</span> ناقص <span class="neg">حاصل ضرب القطر الآخر</span>.</p>
-        <p>مثال: <span class="m">|3 2; 1 4| = 3×4 − 2×1 = 10</span></p>
-      </div>
-      <div class="card wide">
-        <h3><span class="n">3</span>محدد مصفوفة ٣×٣ بالتوسع على الصف الأول</h3>
-        <div class="row"><span class="mat c3"><span class="hl">a</span><span class="hl">b</span><span class="hl">c</span><span>d</span><span>e</span><span>f</span><span>g</span><span>h</span><span>i</span></span></div>
-        <div class="formula"><span class="m">a(ei − fh) − b(di − fg) + c(dh − eg)</span></div>
+        <h3><span class="n">2</span>الصيغة القياسية</h3>
+        <div class="formula"><span class="m"><span class="pos">a</span> + <span class="neg">b</span>i</span></div>
         <ul>
-          <li>كل عنصر في الصف الأول يُضرب في محدد ٢×٢ ينتج من حذف صفه وعموده.</li>
-          <li>الإشارات بالتناوب: <span class="m pos">+</span> ثم <span class="m neg">−</span> ثم <span class="m pos">+</span>.</li>
-          <li>طريقة الأقطار تعطي النتيجة نفسها: اجمع حواصل ضرب الأقطار الثلاثة المتجهة لليمين، واطرح حواصل ضرب الأقطار الثلاثة المتجهة لليسار، بعد إعادة كتابة العمودين الأولين على يمين المصفوفة.</li>
+          <li><span class="pos">a</span>: الجزء الحقيقي.</li>
+          <li><span class="neg">b</span>: الجزء التخيلي (معامل <span class="m">i</span>).</li>
+          <li>يتساوى عددان مركبان إذا تساوى جزآهما الحقيقيان وجزآهما التخيليان.</li>
         </ul>
       </div>
       <div class="card wide soft">
-        <h3><span class="n">4</span>قاعدة كرامر لنظام ٢×٢</h3>
-        <div class="row"><span class="m">ax + by = e</span><span class="m">cx + dy = f</span></div>
-        <div class="row" style="gap:18px;align-items:flex-start;text-align:center">
-          <div><div class="m">D</div><span class="mat c2"><span>a</span><span>b</span><span>c</span><span>d</span></span><div>المعاملات</div></div>
-          <div><div class="m">D<sub>x</sub></div><span class="mat c2"><span class="hl">e</span><span>b</span><span class="hl">f</span><span>d</span></span><div>نستبدل عمود <span class="m">x</span> بالثوابت</div></div>
-          <div><div class="m">D<sub>y</sub></div><span class="mat c2"><span>a</span><span class="hl">e</span><span>c</span><span class="hl">f</span></span><div>نستبدل عمود <span class="m">y</span> بالثوابت</div></div>
+        <h3><span class="n">3</span>قوى i تتكرر كل ٤</h3>
+        <div class="row" style="gap:10px">
+          <div class="case" style="min-width:70px"><div class="m">i¹</div><b class="m">i</b></div>
+          <div class="case" style="min-width:70px"><div class="m">i²</div><b class="m">−1</b></div>
+          <div class="case" style="min-width:70px"><div class="m">i³</div><b class="m">−i</b></div>
+          <div class="case" style="min-width:70px"><div class="m">i⁴</div><b class="m">1</b></div>
         </div>
-        <div class="formula"><span class="m">x = D<sub>x</sub> / D &nbsp;&nbsp; , &nbsp;&nbsp; y = D<sub>y</sub> / D</span></div>
-        <p>في نظام ٣×٣ نضيف <span class="m">z = D<sub>z</sub>/D</span> بنفس الفكرة: نستبدل عمود المتغير بعمود الثوابت.</p>
+        <p>لحساب <span class="m">iⁿ</span> اقسم <span class="m">n</span> على 4 وانظر إلى الباقي: 1 يعطي <span class="m">i</span>، و2 يعطي <span class="m">−1</span>، و3 يعطي <span class="m">−i</span>، و0 يعطي <span class="m">1</span>.</p>
+        <p>مثال: <span class="m">i²³</span>، والباقي <span class="m">23 ÷ 4 = 5</span> والباقي 3، إذن <span class="m ac">i²³ = −i</span>.</p>
+        <div class="eq" style="margin-top:10px"><span style="color:var(--ink)">جرّب:</span><span>i</span><input id="pn" type="number" step="1" value="23" aria-label="الأس n"><span>=</span><b class="m ac" id="pres" aria-live="polite"></b></div>
       </div>
       <div class="card">
-        <h3><span class="n">5</span>مثال محلول</h3>
-        <div class="row"><span class="m">2x + y = 7</span><span class="m">x − y = 2</span></div>
+        <h3><span class="n">4</span>الجمع والطرح</h3>
+        <p>نجمع (أو نطرح) الجزأين الحقيقيين معًا والجزأين التخيليين معًا.</p>
+        <div class="m">(3 + 2i) + (1 − 5i) = 4 − 3i</div>
+        <div class="m">(3 + 2i) − (1 − 5i) = 2 + 7i</div>
+      </div>
+      <div class="card">
+        <h3><span class="n">5</span>الضرب</h3>
+        <p>نوزّع كما في كثيرات الحدود، ثم نعوّض <span class="m">i² = −1</span>.</p>
         <ol class="steps">
-          <li><span class="m">D = 2(−1) − 1(1) = −3</span></li>
-          <li><span class="m">D<sub>x</sub> = 7(−1) − 1(2) = −9</span></li>
-          <li><span class="m">D<sub>y</sub> = 2(2) − 7(1) = −3</span></li>
-          <li><span class="m ac">x = 3 , y = 1</span></li>
+          <li><span class="m">(2+3i)(1−2i) = 2 − 4i + 3i − 6i²</span></li>
+          <li><span class="m">= 2 − i + 6</span></li>
+          <li><span class="m ac">= 8 − i</span></li>
         </ol>
-        <p>تحقق: <span class="m">2(3)+1 = 7</span> ✓ &nbsp; <span class="m">3−1 = 2</span> ✓</p>
       </div>
-      <div class="card">
-        <h3><span class="n">6</span>ماذا لو كان <span class="m">D = 0</span>؟</h3>
-        <p>لا نستخدم كرامر لإيجاد حل وحيد، لأن القسمة على صفر غير معرّفة. يوجد احتمالان:</p>
-        <ul>
-          <li>لا يوجد حل (مستقيمان متوازيان).</li>
-          <li>عدد لا نهائي من الحلول (مستقيمان منطبقان).</li>
-        </ul>
-        <div class="note">الفرق بين الحالتين يظهر بفحص <span class="m">D<sub>x</sub></span> و <span class="m">D<sub>y</sub></span> أو بالحذف.</div>
-      </div>
-      <div class="card wide">
-        <h3><span class="n">7</span>تطبيق: مساحة المثلث</h3>
-        <p>رءوس المثلث <span class="m">(x₁,y₁) (x₂,y₂) (x₃,y₃)</span>:</p>
-        <div class="formula"><span class="m">المساحة = ½ | det [x₁ y₁ 1; x₂ y₂ 1; x₃ y₃ 1] |</span></div>
-        <p>نأخذ القيمة المطلقة لأن المساحة لا تكون سالبة. مثال: الرءوس <span class="m">(0,0) (4,0) (0,3)</span> تعطي محددًا قيمته <span class="m">12</span>، فالمساحة <span class="m">6</span> وحدات مربعة. وإذا كان المحدد صفرًا فالنقاط الثلاث على استقامة واحدة.</p>
+      <div class="card wide soft">
+        <h3><span class="n">6</span>المرافق والقسمة</h3>
+        <p>مرافق <span class="m">a + bi</span> هو <span class="m">a − bi</span>. حاصل ضرب العدد في مرافقه عدد حقيقي دائمًا:</p>
+        <div class="formula"><span class="m">(a + bi)(a − bi) = a² + b²</span></div>
+        <p>للقسمة نضرب البسط والمقام في <b>مرافق المقام</b>:</p>
+        <ol class="steps">
+          <li><span class="m">(1+2i)/(3−i) = (1+2i)(3+i) / (3−i)(3+i)</span></li>
+          <li><span class="m">= (3 + i + 6i + 2i²) / (9 + 1) = (1 + 7i) / 10</span></li>
+          <li><span class="m ac">= 1/10 + (7/10)i</span></li>
+        </ol>
       </div>
       <div class="card wide">
-        <h3><span class="n">8</span>جرّب بنفسك: حاسبة كرامر</h3>
+        <h3><span class="n">7</span>جرّب بنفسك: حاسبة الأعداد المركبة</h3>
         <div class="lab">
-          <div class="seg" role="group" aria-label="حجم النظام">
-            <button type="button" id="m2" aria-pressed="true">٢×٢</button>
-            <button type="button" id="m3" aria-pressed="false">٣×٣</button>
+          <div class="eqs">
+            <div class="eq"><span>z₁ = (</span><input id="ca" type="number" step="1" value="2" aria-label="الجزء الحقيقي للعدد الأول"><span>+</span><input id="cb" type="number" step="1" value="3" aria-label="الجزء التخيلي للعدد الأول"><span>i )</span></div>
+            <div class="eq"><span>z₂ = (</span><input id="cc" type="number" step="1" value="1" aria-label="الجزء الحقيقي للعدد الثاني"><span>+</span><input id="cd" type="number" step="1" value="-2" aria-label="الجزء التخيلي للعدد الثاني"><span>i )</span></div>
           </div>
-          <div class="eqs" id="eqs"></div>
-          <div class="out" id="cout" aria-live="polite"></div>
+          <div class="out" id="cres" aria-live="polite"></div>
         </div>
       </div>
     </div>
-    <div class="foot">ملخص مبني على عنوان الدرس ٢-٤ في كتاب رياضيات ٢ (ثاني ثانوي، الفصل الأول). قارن الأمثلة والصياغة بكتابك.</div>
+    <div class="foot">ملخص مبني على عنوان الدرس ٣-١ في كتاب رياضيات ٢ (ثاني ثانوي، الفصل الأول). قارن الأمثلة والصياغة بكتابك.</div>
   </article>
   <div class="cta">
     <p>انتهى الشرح. حان وقت الاختبار.</p>
@@ -420,49 +412,38 @@ button,a{-webkit-tap-highlight-color:transparent}
   }
   window.addEventListener("hashchange",route);
 
-  // ---------- lesson 1 calculator ----------
-  function det2(a,b,c,d){return a*d-b*c}
-  function det3(m){return m[0][0]*(m[1][1]*m[2][2]-m[1][2]*m[2][1])-m[0][1]*(m[1][0]*m[2][2]-m[1][2]*m[2][0])+m[0][2]*(m[1][0]*m[2][1]-m[1][1]*m[2][0])}
-  var N=2, defaults={2:[[2,1,7],[1,-1,2]],3:[[1,1,1,6],[2,-1,1,3],[1,2,-1,2]]}, vars=["x","y","z"];
-  var eqs=document.getElementById("eqs"), cout=document.getElementById("cout");
-  function build(){
-    eqs.innerHTML="";
-    for(var i=0;i<N;i++){
-      var row=document.createElement("div");row.className="eq";
-      for(var j=0;j<=N;j++){
-        if(j===N){var e=document.createElement("span");e.textContent="=";row.appendChild(e)}
-        var inp=document.createElement("input");inp.type="number";inp.step="1";
-        inp.id="c"+i+"_"+j;inp.value=defaults[N][i][j];
-        inp.setAttribute("aria-label","المعادلة "+(i+1)+(j<N?" معامل "+vars[j]:" الثابت"));
-        inp.addEventListener("input",calc);row.appendChild(inp);
-        if(j<N){var s=document.createElement("span");s.textContent=vars[j]+(j<N-1?" +":"");row.appendChild(s)}
-      }
-      eqs.appendChild(row);
+  // ---------- lesson 1: complex numbers ----------
+  function fix(s){return s.replace(/-/g,"\u2212")}
+  function cstr(rn,rd,imn,imd){
+    var parts=[];
+    if(rn!==0||imn===0)parts.push(frac(rn,rd));
+    if(imn!==0){
+      var f=frac(imn,imd),neg=f.charAt(0)==="-",abs=neg?f.slice(1):f;
+      if(abs==="1")abs="";
+      var t=(abs.indexOf("/")>-1?"("+abs+")":abs)+"i";
+      parts.push(parts.length?(neg?"- ":"+ ")+t:(neg?"-":"")+t);
     }
-    calc();
+    return parts.join(" ");
   }
-  function val(i,j){var v=parseInt(document.getElementById("c"+i+"_"+j).value,10);return isNaN(v)?0:v}
-  function calc(){
-    var A=[],B=[],i,j;
-    for(i=0;i<N;i++){A.push([]);for(j=0;j<N;j++)A[i].push(val(i,j));B.push(val(i,N))}
-    function rep(col){return A.map(function(r,i){var c=r.slice();c[col]=B[i];return c})}
-    var D,Ds=[];
-    if(N===2){D=det2(A[0][0],A[0][1],A[1][0],A[1][1]);for(j=0;j<2;j++){var M=rep(j);Ds.push(det2(M[0][0],M[0][1],M[1][0],M[1][1]))}}
-    else{D=det3(A);for(j=0;j<3;j++)Ds.push(det3(rep(j)))}
-    var h='<div class="line"><span class="m">D = '+D+'</span>';
-    for(j=0;j<N;j++)h+='<span class="m">D<sub>'+vars[j]+'</sub> = '+Ds[j]+'</span>';
-    h+='</div>';
-    if(D===0)h+='<div class="note">D = 0، لذلك لا يوجد حل وحيد بقاعدة كرامر. النظام إما بلا حل وإما له عدد لا نهائي من الحلول.</div>';
-    else{
-      h+='<div class="line res">';
-      for(j=0;j<N;j++){var f=frac(Ds[j],D);h+='<span class="m ac">'+vars[j]+' = '+sg(Ds[j])+'/'+sg(D)+' = '+(f.indexOf("/")>-1?f+' ≈ '+dec(Ds[j]/D):f)+'</span>'}
-      h+='</div>';
-    }
-    cout.innerHTML=h;
+  function gi(id){var v=parseInt(document.getElementById(id).value,10);return isNaN(v)?0:v}
+  function line(label,txt){return '<div class="line"><span>'+label+'</span><span class="m ac">'+fix(txt)+'</span></div>'}
+  function ccalc(){
+    var a=gi("ca"),b=gi("cb"),c=gi("cc"),d=gi("cd"),den=c*c+d*d,h="";
+    h+=line("المجموع",cstr(a+c,1,b+d,1));
+    h+=line("الفرق",cstr(a-c,1,b-d,1));
+    h+=line("الضرب",cstr(a*c-b*d,1,a*d+b*c,1));
+    h+=den===0?'<div class="note">القسمة على صفر غير ممكنة.</div>':line("القسمة",cstr(a*c+b*d,den,b*c-a*d,den));
+    h+=line("مرافق z₁",cstr(a,1,-b,1));
+    h+=line("z₁ × مرافقه",String(a*a+b*b));
+    document.getElementById("cres").innerHTML=h;
   }
-  document.getElementById("m2").onclick=function(){N=2;this.setAttribute("aria-pressed","true");document.getElementById("m3").setAttribute("aria-pressed","false");build()};
-  document.getElementById("m3").onclick=function(){N=3;this.setAttribute("aria-pressed","true");document.getElementById("m2").setAttribute("aria-pressed","false");build()};
-  build();
+  ["ca","cb","cc","cd"].forEach(function(id){document.getElementById(id).addEventListener("input",ccalc)});
+  function ipow(){
+    var n=gi("pn"),m=((n%4)+4)%4;
+    document.getElementById("pres").textContent=fix(["1","i","-1","-i"][m]);
+  }
+  document.getElementById("pn").addEventListener("input",ipow);
+  ccalc();ipow();
 
   // ---------- lesson 2 explorer ----------
   var sa=document.getElementById("sa"),sb=document.getElementById("sb"),sc=document.getElementById("sc");
@@ -557,12 +538,12 @@ button,a{-webkit-tap-highlight-color:transparent}
     return {start:start};
   }
   var quizzes={
-    q1:Quiz("quiz1",{title:"اختبار الدرس ٢-٤: المحددات وقاعدة كرامر",color:"var(--t1)",nextHref:"#lesson-2",nextLabel:"الدرس التالي ←",qs:[
-      {q:'ما قيمة محدد المصفوفة <span class="m">|3 2; 1 4|</span> ؟',o:["10","14","5","−10"],a:0,e:"3×4 − 2×1 = 10."},
-      {q:'في قاعدة كرامر، إذا كان <span class="m">D = 0</span> فإن:',o:["x = 0","لا يوجد حل وحيد بهذه القاعدة","y = 1","للنظام حل وحيد دائمًا"],a:1,e:"القسمة على D غير ممكنة، فيكون النظام بلا حل أو بعدد لا نهائي من الحلول."},
-      {q:'في النظام <span class="m">2x + y = 7 , x − y = 2</span> ما قيمة <span class="m">y</span> ؟',o:["3","−1","1","2"],a:2,e:'D<sub>y</sub> = −3 و D = −3 فتكون y = 1.'},
-      {q:'ما قيمة محدد المصفوفة <span class="m">|2 0; 5 −3|</span> ؟',o:["−6","6","−15","15"],a:0,e:"2×(−3) − 0×5 = −6."},
-      {q:'عند إيجاد <span class="m">z</span> في نظام ٣×٣ بقاعدة كرامر نحسب <span class="m">D<sub>z</sub></span> بعد أن:',o:["نستبدل عمود z بعمود الثوابت","نحذف عمود z","نستبدل عمود x بعمود الثوابت","نضرب الصف الأول في z"],a:0,e:"نستبدل عمود معاملات المتغير المطلوب بعمود الثوابت."}
+    q1:Quiz("quiz1",{title:"اختبار الدرس ٣-١: الأعداد المركبة",color:"var(--t1)",nextHref:"#lesson-2",nextLabel:"الدرس التالي ←",qs:[
+      {q:'ما قيمة <span class="m">i⁷</span> ؟',o:["i","−i","1","−1"],a:1,e:"7 ÷ 4 باقيه 3، و i³ = −i."},
+      {q:'ناتج <span class="m">(3 + 2i) + (1 − 5i)</span> هو:',o:["4 − 3i","4 + 3i","2 + 7i","2 − 3i"],a:0,e:"نجمع الحقيقي مع الحقيقي: 3+1=4، والتخيلي مع التخيلي: 2−5=−3."},
+      {q:'ناتج <span class="m">(2 + 3i)(1 − 2i)</span> هو:',o:["8 − i","2 − 6i","8 + i","−4 − i"],a:0,e:"2 − 4i + 3i − 6i² = 2 − i + 6 = 8 − i."},
+      {q:'مرافق العدد <span class="m">5 − 4i</span> هو:',o:["5 + 4i","−5 + 4i","−5 − 4i","5 − 4i"],a:0,e:"المرافق يغيّر إشارة الجزء التخيلي فقط."},
+      {q:'ناتج <span class="m">(2 + 3i)(2 − 3i)</span> هو:',o:["13","−5","4 + 9i","5"],a:0,e:"العدد × مرافقه = a² + b² = 4 + 9 = 13."}
     ]}),
     q2:Quiz("quiz2",{title:"اختبار الدرس ٣-٢: القانون العام والمميز",color:"var(--t2)",nextHref:"#home",nextLabel:"العودة للرئيسية",qs:[
       {q:'ما نوع جذور المعادلة <span class="m">x² − 6x + 9 = 0</span> ؟',o:["حقيقيان مختلفان","جذر حقيقي مكرر","مركبان","لا توجد جذور"],a:1,e:"Δ = 36 − 36 = 0."},
